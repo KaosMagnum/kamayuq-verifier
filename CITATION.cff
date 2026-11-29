@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata from this file."
 type: software
 title: "kamayuq-verifier: Hybrid Post-Quantum W3C Verifiable Credentials & Open Badges 3.0 WASM Verifier"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-11-29"
 license: MIT
 authors:
